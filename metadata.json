@@ -1,0 +1,8 @@
+{
+  "name": "Walkie Talkie Web App",
+  "description": "A real-time walkie talkie application connecting users on the same frequency.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
